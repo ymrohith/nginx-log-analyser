@@ -1,17 +1,21 @@
-# Nginx Log Analyser
+# nginx-log-analyser
+Script to analyse Nginx access logs using Bash
 
-A simple shell script to analyze Nginx access logs.
+## Features:
+- Top 5 IP addresses with most requests  
+- Top 5 most requested paths  
+- Top 5 response status codes  
+- Top 5 user agents  
 
-## Features
-- Top 5 IP addresses with most requests
-- Top 5 most requested paths
-- Top 5 response status codes
-- Top 5 user agents
-
-## Usage
+## How to Run:
 ```bash
+chmod +x nginx-log-analyser.sh
 ./nginx-log-analyser.sh access.log
 
-## Project URL
-https://roadmap.sh/projects/nginx-log-analyser
+## Github Repository URL:
 
+https://github.com/ymrohith/nginx-log-analyser
+
+## Project URL:
+
+https://roadmap.sh/projects/nginx-log-analyser
